@@ -36,6 +36,7 @@ Serve Windows a 64 bit. È stato provato su Windows 11.
 
 - Al primo avvio si aggiunge ai programmi che partono con Windows. Si spegne in Impostazioni, scheda Chiusura.
 - Per silenziare il microfono in un programma solo può servire VB-CABLE, un microfono virtuale gratuito di [VB-Audio](https://vb-audio.com/Cable/). Se manca, WinChill propone di scaricarlo dal loro sito e apre il loro installatore. Si può rimandare.
+- Per far sentire la voce con i filtri, in Discord o nel gioco scegli «CABLE Output» come microfono.
 - Calendario, appunti e impostazioni restano sul tuo PC, in `%APPDATA%\WinChill`.
 - Le istruzioni complete sono in `LEGGIMI.txt`, dentro lo zip, insieme alle licenze dei componenti usati.
 
